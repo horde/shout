@@ -24,7 +24,6 @@ class RecordingDetailsForm extends Horde_Form {
         $this->addVariable(_("Name"), 'name', 'text', true);
         //$this->addVariable(_("Description"), 'description', 'text', true);
         //$this->addVariable(_("Text"), 'text', 'text', true);
-        return true;
     }
 
     public function execute()

@@ -43,8 +43,6 @@ class MenuForm extends Horde_Form {
         }
         $this->addVariable(_("Recording"), 'recording_id', 'enum', true, false,
                            null, array($list));
-
-        return true;
     }
 
     public function execute()

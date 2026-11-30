@@ -57,7 +57,6 @@ class NumberDetailsForm extends Horde_Form {
             $this->addVariable(_("Menu"), 'menuName', 'enum', false,
                                          false, null, array($list));
         }
-        return true;
     }
 
     /**

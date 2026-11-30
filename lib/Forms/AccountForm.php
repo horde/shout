@@ -40,8 +40,6 @@ class AccountDetailsForm extends Horde_Form {
         $this->addVariable(_("Account Name"), 'name', 'text', true);
         $this->addVariable(_("Account Code"), 'code', 'text', true);
         $this->addVariable(_("Admin PIN"), 'adminpin', 'number', false);
-
-        return true;
     }
 
     /**

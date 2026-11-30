@@ -37,8 +37,6 @@ class DeviceDetailsForm extends Horde_Form {
         $this->addVariable(_("Reset authentication token?"), 'genauthtok',
                            'boolean', false, false);//,
                           // _("If checked, the system will generate new device ID and password.  The associated device will need to be reconfigured with the new information."));
-
-        return true;
     }
 
     public function execute()

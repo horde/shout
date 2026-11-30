@@ -42,8 +42,6 @@ class ExtensionDetailsForm extends Horde_Form {
         $this->addVariable(_("E-Mail Address"), 'email', 'email', true);
         //$this->addVariable(_("Pager E-Mail Address"), 'pageremail', 'email', false);
         $this->addVariable(_("PIN"), 'mailboxpin', 'int', true);
-
-        return true;
     }
 
     /**

@@ -32,7 +32,6 @@ class ConferenceDetailsForm extends Horde_Form {
         $this->addVariable(_("Room Name"), 'name', 'text', true);
         $this->addVariable(_("Room Number"), 'roomno', 'number', true);
         $this->addVariable(_("PIN"), 'pin', 'number', false);
-        return true;
     }
 
     public function execute()
