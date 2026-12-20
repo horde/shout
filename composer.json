@@ -16,10 +16,10 @@
             "role": "lead"
         }
     ],
-    "time": "2026-05-19",
+    "time": "2026-12-19",
     "repositories": [],
     "require": {
-        "horde/horde-installer-plugin": "dev-FRAMEWORK_6_0 || ^3 || ^2",
+        "horde/horde-installer-plugin": "^3 || ^2",
         "php": "^8"
     },
     "require-dev": {},
@@ -40,7 +40,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-FRAMEWORK_6_0": "1.x-dev"
+            "dev-FRAMEWORK_6_1": "1.x-dev"
         }
     }
 }
